@@ -1,0 +1,402 @@
+[
+  {
+    "id": "party_truth_001",
+    "gameType": "truth_or_dare",
+    "prompt": "What is the funniest thing that has happened to you at a party?",
+    "optionA": null,
+    "optionB": null,
+    "category": "Funny",
+    "difficulty": "Easy",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "party_truth_002",
+    "gameType": "truth_or_dare",
+    "prompt": "What is a song you secretly love but rarely admit?",
+    "optionA": null,
+    "optionB": null,
+    "category": "Funny",
+    "difficulty": "Easy",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "party_truth_003",
+    "gameType": "truth_or_dare",
+    "prompt": "What is the most unusual food combination you enjoy?",
+    "optionA": null,
+    "optionB": null,
+    "category": "Funny",
+    "difficulty": "Easy",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "party_truth_004",
+    "gameType": "truth_or_dare",
+    "prompt": "Have you ever laughed at a moment when you were supposed to be serious?",
+    "optionA": null,
+    "optionB": null,
+    "category": "Funny",
+    "difficulty": "Medium",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "party_truth_005",
+    "gameType": "truth_or_dare",
+    "prompt": "What is one small thing that instantly improves your mood?",
+    "optionA": null,
+    "optionB": null,
+    "category": "Personal",
+    "difficulty": "Easy",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "party_truth_006",
+    "gameType": "truth_or_dare",
+    "prompt": "What is a skill you wish you had learned earlier?",
+    "optionA": null,
+    "optionB": null,
+    "category": "Personal",
+    "difficulty": "Medium",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "party_truth_007",
+    "gameType": "truth_or_dare",
+    "prompt": "What is the most spontaneous thing you have ever done?",
+    "optionA": null,
+    "optionB": null,
+    "category": "Adventure",
+    "difficulty": "Medium",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "party_truth_008",
+    "gameType": "truth_or_dare",
+    "prompt": "Which fictional character would you invite to a dinner party?",
+    "optionA": null,
+    "optionB": null,
+    "category": "Creative",
+    "difficulty": "Easy",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "party_truth_009",
+    "gameType": "truth_or_dare",
+    "prompt": "What is one harmless misconception people often have about you?",
+    "optionA": null,
+    "optionB": null,
+    "category": "Personal",
+    "difficulty": "Challenge",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "party_truth_010",
+    "gameType": "truth_or_dare",
+    "prompt": "If you could relive one fun day, which day would you choose?",
+    "optionA": null,
+    "optionB": null,
+    "category": "Personal",
+    "difficulty": "Challenge",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "party_dare_001",
+    "gameType": "truth_or_dare",
+    "prompt": "Do your best impression of a cartoon character for 15 seconds.",
+    "optionA": null,
+    "optionB": null,
+    "category": "Funny",
+    "difficulty": "Easy",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "party_dare_002",
+    "gameType": "truth_or_dare",
+    "prompt": "Hum a well-known song and let others guess it.",
+    "optionA": null,
+    "optionB": null,
+    "category": "Creative",
+    "difficulty": "Easy",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "party_dare_003",
+    "gameType": "truth_or_dare",
+    "prompt": "Speak like a news presenter for the next two turns.",
+    "optionA": null,
+    "optionB": null,
+    "category": "Funny",
+    "difficulty": "Medium",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "party_dare_004",
+    "gameType": "truth_or_dare",
+    "prompt": "Make up a two-line slogan for the person on your left.",
+    "optionA": null,
+    "optionB": null,
+    "category": "Creative",
+    "difficulty": "Easy",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "party_dare_005",
+    "gameType": "truth_or_dare",
+    "prompt": "Do a 10-second victory dance.",
+    "optionA": null,
+    "optionB": null,
+    "category": "Action",
+    "difficulty": "Easy",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "party_dare_006",
+    "gameType": "truth_or_dare",
+    "prompt": "Describe your day using only three sound effects.",
+    "optionA": null,
+    "optionB": null,
+    "category": "Funny",
+    "difficulty": "Medium",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "party_dare_007",
+    "gameType": "truth_or_dare",
+    "prompt": "Invent a new holiday and explain how people celebrate it.",
+    "optionA": null,
+    "optionB": null,
+    "category": "Creative",
+    "difficulty": "Medium",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "party_dare_008",
+    "gameType": "truth_or_dare",
+    "prompt": "Try to say a tongue twister three times clearly.",
+    "optionA": null,
+    "optionB": null,
+    "category": "Challenge",
+    "difficulty": "Challenge",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "party_dare_009",
+    "gameType": "truth_or_dare",
+    "prompt": "Give a sincere compliment to someone in the group.",
+    "optionA": null,
+    "optionB": null,
+    "category": "Social",
+    "difficulty": "Easy",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "party_dare_010",
+    "gameType": "truth_or_dare",
+    "prompt": "Pretend to host a cooking show while describing an imaginary dish.",
+    "optionA": null,
+    "optionB": null,
+    "category": "Creative",
+    "difficulty": "Challenge",
+    "packId": "party",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "party_wyr_001",
+    "gameType": "would_you_rather",
+    "prompt": "Would you rather…?",
+    "optionA": "Be able to make everyone laugh",
+    "optionB": "Be able to make everyone feel calm",
+    "category": "Funny",
+    "difficulty": "Easy",
+    "packId": "party",
+    "explanation": null,
+    "tags": []
+  },
+  {
+    "id": "party_wyr_002",
+    "gameType": "would_you_rather",
+    "prompt": "Would you rather…?",
+    "optionA": "Host the perfect party",
+    "optionB": "Attend an unforgettable concert",
+    "category": "Lifestyle",
+    "difficulty": "Easy",
+    "packId": "party",
+    "explanation": null,
+    "tags": []
+  },
+  {
+    "id": "party_wyr_003",
+    "gameType": "would_you_rather",
+    "prompt": "Would you rather…?",
+    "optionA": "Always choose the music",
+    "optionB": "Always choose the snacks",
+    "category": "Lifestyle",
+    "difficulty": "Easy",
+    "packId": "party",
+    "explanation": null,
+    "tags": []
+  },
+  {
+    "id": "party_wyr_004",
+    "gameType": "would_you_rather",
+    "prompt": "Would you rather…?",
+    "optionA": "Play a team game with friends",
+    "optionB": "Solve a mystery together",
+    "category": "Adventure",
+    "difficulty": "Medium",
+    "packId": "party",
+    "explanation": null,
+    "tags": []
+  },
+  {
+    "id": "party_wyr_005",
+    "gameType": "would_you_rather",
+    "prompt": "Would you rather…?",
+    "optionA": "Have a party on a beach",
+    "optionB": "Have a party on a rooftop",
+    "category": "Travel",
+    "difficulty": "Medium",
+    "packId": "party",
+    "explanation": null,
+    "tags": []
+  },
+  {
+    "id": "party_wyr_006",
+    "gameType": "would_you_rather",
+    "prompt": "Would you rather…?",
+    "optionA": "Be famous for your creativity",
+    "optionB": "Be famous for your kindness",
+    "category": "Personal",
+    "difficulty": "Medium",
+    "packId": "party",
+    "explanation": null,
+    "tags": []
+  },
+  {
+    "id": "party_wyr_007",
+    "gameType": "would_you_rather",
+    "prompt": "Would you rather…?",
+    "optionA": "Sing every thought out loud for a day",
+    "optionB": "Dance whenever you hear music for a day",
+    "category": "Funny",
+    "difficulty": "Challenge",
+    "packId": "party",
+    "explanation": null,
+    "tags": []
+  },
+  {
+    "id": "party_wyr_008",
+    "gameType": "would_you_rather",
+    "prompt": "Would you rather…?",
+    "optionA": "Plan every detail of a celebration",
+    "optionB": "Enjoy a completely surprise celebration",
+    "category": "Lifestyle",
+    "difficulty": "Challenge",
+    "packId": "party",
+    "explanation": null,
+    "tags": []
+  },
+  {
+    "id": "party_wyr_009",
+    "gameType": "would_you_rather",
+    "prompt": "Would you rather…?",
+    "optionA": "Win a quiz contest as a team",
+    "optionB": "Win a treasure hunt as a team",
+    "category": "Adventure",
+    "difficulty": "Challenge",
+    "packId": "party",
+    "explanation": null,
+    "tags": []
+  },
+  {
+    "id": "party_wyr_010",
+    "gameType": "would_you_rather",
+    "prompt": "Would you rather…?",
+    "optionA": "Have a small gathering every weekend",
+    "optionB": "Have one huge celebration each year",
+    "category": "Lifestyle",
+    "difficulty": "Challenge",
+    "packId": "party",
+    "explanation": null,
+    "tags": []
+  }
+]

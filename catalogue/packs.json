@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "catalogueVersion": 1,
+  "packs": [
+    {
+      "packId": "party",
+      "name": "Party Pack",
+      "description": "Extra Truth or Dare and Would You Rather prompts for group fun.",
+      "questionCount": 30,
+      "games": [
+        "truth_or_dare",
+        "would_you_rather"
+      ],
+      "file": "packs/party.json",
+      "downloadUrl": "https://raw.githubusercontent.com/sanjeetkumarcse/funcircle-question-packs/main/packs/party.json",
+      "isFree": true,
+      "language": "en",
+      "version": 1
+    }
+  ]
+}
