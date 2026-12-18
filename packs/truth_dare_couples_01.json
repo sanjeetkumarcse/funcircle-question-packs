@@ -1,0 +1,482 @@
+[
+  {
+    "id": "td_couples_truth_001",
+    "gameType": "truth_or_dare",
+    "prompt": "What was your first impression of me?",
+    "category": "Relationship",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_002",
+    "gameType": "truth_or_dare",
+    "prompt": "What small thing do I do that makes you smile?",
+    "category": "Romance",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_003",
+    "gameType": "truth_or_dare",
+    "prompt": "Which memory of us would you happily relive?",
+    "category": "Memories",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_004",
+    "gameType": "truth_or_dare",
+    "prompt": "What is one activity you would love us to try together?",
+    "category": "Adventure",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_005",
+    "gameType": "truth_or_dare",
+    "prompt": "What song reminds you of our relationship?",
+    "category": "Romance",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_006",
+    "gameType": "truth_or_dare",
+    "prompt": "When do you feel most appreciated by me?",
+    "category": "Relationship",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_007",
+    "gameType": "truth_or_dare",
+    "prompt": "What is something new you have learned about me recently?",
+    "category": "Relationship",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_008",
+    "gameType": "truth_or_dare",
+    "prompt": "What is one goal you would like us to work toward together?",
+    "category": "Future",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_009",
+    "gameType": "truth_or_dare",
+    "prompt": "What is your favourite way for us to spend a quiet day?",
+    "category": "Lifestyle",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_010",
+    "gameType": "truth_or_dare",
+    "prompt": "What is one tradition you would like us to start?",
+    "category": "Future",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_011",
+    "gameType": "truth_or_dare",
+    "prompt": "What is something you were nervous to tell me at first?",
+    "category": "Relationship",
+    "difficulty": "Challenge",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_012",
+    "gameType": "truth_or_dare",
+    "prompt": "Which of my qualities do you admire most, and why?",
+    "category": "Appreciation",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_013",
+    "gameType": "truth_or_dare",
+    "prompt": "What is one place you dream of visiting together?",
+    "category": "Travel",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_014",
+    "gameType": "truth_or_dare",
+    "prompt": "What is one thing we could do to communicate better?",
+    "category": "Relationship",
+    "difficulty": "Challenge",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_015",
+    "gameType": "truth_or_dare",
+    "prompt": "What moment made you feel especially close to me?",
+    "category": "Memories",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_016",
+    "gameType": "truth_or_dare",
+    "prompt": "What is one hobby you would enjoy learning together?",
+    "category": "Lifestyle",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_017",
+    "gameType": "truth_or_dare",
+    "prompt": "What is a funny habit of mine that you secretly like?",
+    "category": "Funny",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_018",
+    "gameType": "truth_or_dare",
+    "prompt": "What does a perfect date with me look like to you?",
+    "category": "Romance",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_019",
+    "gameType": "truth_or_dare",
+    "prompt": "What is one promise you think makes a relationship stronger?",
+    "category": "Relationship",
+    "difficulty": "Challenge",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_truth_020",
+    "gameType": "truth_or_dare",
+    "prompt": "What is something you hope we will celebrate together one day?",
+    "category": "Future",
+    "difficulty": "Challenge",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_dare_001",
+    "gameType": "truth_or_dare",
+    "prompt": "Give your partner a sincere compliment without using the words lovely or beautiful.",
+    "category": "Appreciation",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_002",
+    "gameType": "truth_or_dare",
+    "prompt": "Recreate the way you first greeted each other.",
+    "category": "Funny",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_003",
+    "gameType": "truth_or_dare",
+    "prompt": "Hold your partner's hand and share one thing you appreciate about them.",
+    "category": "Romance",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_004",
+    "gameType": "truth_or_dare",
+    "prompt": "Do a 20-second silly dance together.",
+    "category": "Funny",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_005",
+    "gameType": "truth_or_dare",
+    "prompt": "Choose a song and sing one line to your partner.",
+    "category": "Romance",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_006",
+    "gameType": "truth_or_dare",
+    "prompt": "Plan a surprise mini-date using only things available at home.",
+    "category": "Romance",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_007",
+    "gameType": "truth_or_dare",
+    "prompt": "Draw a quick portrait of your partner in one minute.",
+    "category": "Funny",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_008",
+    "gameType": "truth_or_dare",
+    "prompt": "Describe your partner as a movie title and explain why.",
+    "category": "Funny",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_009",
+    "gameType": "truth_or_dare",
+    "prompt": "Give your partner a relaxing shoulder massage for 30 seconds, if they agree.",
+    "category": "Care",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_010",
+    "gameType": "truth_or_dare",
+    "prompt": "Make up a two-line poem about your partner.",
+    "category": "Romance",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_011",
+    "gameType": "truth_or_dare",
+    "prompt": "Let your partner choose a song for you both to dance to.",
+    "category": "Romance",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_012",
+    "gameType": "truth_or_dare",
+    "prompt": "Share three reasons you are grateful for your partner.",
+    "category": "Appreciation",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_013",
+    "gameType": "truth_or_dare",
+    "prompt": "Speak in a dramatic movie-trailer voice for the next two minutes.",
+    "category": "Funny",
+    "difficulty": "Challenge",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_014",
+    "gameType": "truth_or_dare",
+    "prompt": "Plan a dream weekend together in 60 seconds.",
+    "category": "Future",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_015",
+    "gameType": "truth_or_dare",
+    "prompt": "Recreate a memorable photo pose together.",
+    "category": "Memories",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_016",
+    "gameType": "truth_or_dare",
+    "prompt": "Invent a secret handshake together.",
+    "category": "Funny",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_017",
+    "gameType": "truth_or_dare",
+    "prompt": "Tell a one-minute story about your future adventure together.",
+    "category": "Future",
+    "difficulty": "Challenge",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_018",
+    "gameType": "truth_or_dare",
+    "prompt": "Prepare or arrange a small snack for your partner, if available.",
+    "category": "Care",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_019",
+    "gameType": "truth_or_dare",
+    "prompt": "Take turns naming five things you both enjoy.",
+    "category": "Connection",
+    "difficulty": "Challenge",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_dare_020",
+    "gameType": "truth_or_dare",
+    "prompt": "Give your partner a warm hug for 20 seconds, if they are comfortable.",
+    "category": "Romance",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  }
+]
