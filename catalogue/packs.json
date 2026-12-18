@@ -1,3 +1,4 @@
+
 {
   "schemaVersion": 1,
   "catalogueVersion": 1,
@@ -16,16 +17,21 @@
       "isFree": true,
       "language": "en",
       "version": 1
-    }
-,
+    },
     {
-  "packId": "flashcard_science_01",
-  "name": "Science Flashcards - Pack 1",
-  "description": "Science question and answer cards.",
-  "questionCount": 20,
-  "downloadUrl": "https://raw.githubusercontent.com/sanjeetkumarcse/funcircle-question-packs/main/packs/flashcard_science_01.json",
-  "version": 1,
-  "accessCode": "SCIENCE1"
-}
+      "packId": "flashcard_science_01",
+      "name": "Science Flashcards - Pack 1",
+      "description": "Science question and answer cards.",
+      "questionCount": 12,
+      "games": [
+        "flashcard_challenge"
+      ],
+      "file": "packs/flashcard_science_01.json",
+      "downloadUrl": "https://raw.githubusercontent.com/sanjeetkumarcse/funcircle-question-packs/main/packs/flashcard_science_01.json",
+      "isFree": true,
+      "language": "en",
+      "version": 1,
+      "accessCode": "SCIENCE1"
+    }
   ]
 }
