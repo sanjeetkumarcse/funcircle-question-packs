@@ -1,7 +1,7 @@
 
 {
   "schemaVersion": 1,
-  "catalogueVersion": 1,
+  "catalogueVersion": 2,
   "packs": [
     {
       "packId": "party",
@@ -32,6 +32,21 @@
       "language": "en",
       "version": 1,
       "accessCode": "SCIENCE1"
+    },
+    {
+      "packId": "truth_dare_couples_01",
+      "name": "Couples Truth or Dare",
+      "description": "Romantic, funny and relationship-building Truth or Dare questions for couples.",
+      "questionCount": 40,
+      "games": [
+        "truth_or_dare"
+      ],
+      "file": "packs/truth_dare_couples_01.json",
+      "downloadUrl": "https://raw.githubusercontent.com/sanjeetkumarcse/funcircle-question-packs/main/packs/truth_dare_couples_01.json",
+      "isFree": true,
+      "language": "en",
+      "version": 1,
+      "accessCode": "COUPLES1"
     }
   ]
 }
