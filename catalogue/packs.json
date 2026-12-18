@@ -17,5 +17,15 @@
       "language": "en",
       "version": 1
     }
+
+    {
+  "packId": "flashcard_science_01",
+  "name": "Science Flashcards - Pack 1",
+  "description": "Science question and answer cards.",
+  "questionCount": 20,
+  "downloadUrl": "https://raw.githubusercontent.com/sanjeetkumarcse/funcircle-question-packs/main/packs/flashcard_science_01.json",
+  "version": 1,
+  "accessCode": "SCIENCE1"
+}
   ]
 }
