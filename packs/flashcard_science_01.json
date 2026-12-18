@@ -1,165 +1,158 @@
-{
-  "packId": "flashcard_science_01",
-  "name": "Science Starter Pack",
-  "description": "12 introductory science flashcards covering biology, chemistry, physics, and Earth & space.",
-  "gameType": "flashcard_challenge",
-  "version": 1,
-  "questions": [
-    {
-      "id": "fc_sci_001",
-      "gameType": "flashcard_challenge",
-      "prompt": "What is the basic unit of life?",
-      "explanation": "The cell is the basic structural and functional unit of life.",
-      "category": "Biology",
-      "difficulty": "Easy",
-      "packId": "flashcard_science_01",
-      "tags": [
-        "science",
-        "biology"
-      ]
-    },
-    {
-      "id": "fc_sci_002",
-      "gameType": "flashcard_challenge",
-      "prompt": "Which organelle is called the powerhouse of the cell?",
-      "explanation": "The mitochondrion produces most of the cell’s usable energy (ATP).",
-      "category": "Biology",
-      "difficulty": "Easy",
-      "packId": "flashcard_science_01",
-      "tags": [
-        "science",
-        "biology"
-      ]
-    },
-    {
-      "id": "fc_sci_003",
-      "gameType": "flashcard_challenge",
-      "prompt": "What molecule carries genetic instructions?",
-      "explanation": "DNA stores hereditary information used in growth, development, and reproduction.",
-      "category": "Biology",
-      "difficulty": "Easy",
-      "packId": "flashcard_science_01",
-      "tags": [
-        "science",
-        "biology"
-      ]
-    },
-    {
-      "id": "fc_sci_004",
-      "gameType": "flashcard_challenge",
-      "prompt": "What is photosynthesis?",
-      "explanation": "The process by which plants use light energy to make sugars from carbon dioxide and water.",
-      "category": "Biology",
-      "difficulty": "Medium",
-      "packId": "flashcard_science_01",
-      "tags": [
-        "science",
-        "biology"
-      ]
-    },
-    {
-      "id": "fc_sci_005",
-      "gameType": "flashcard_challenge",
-      "prompt": "What is the chemical symbol for sodium?",
-      "explanation": "Na. It comes from the Latin name natrium.",
-      "category": "Chemistry",
-      "difficulty": "Easy",
-      "packId": "flashcard_science_01",
-      "tags": [
-        "science",
-        "chemistry"
-      ]
-    },
-    {
-      "id": "fc_sci_006",
-      "gameType": "flashcard_challenge",
-      "prompt": "What is the pH of a neutral solution at 25°C?",
-      "explanation": "A pH of 7 is neutral at 25°C.",
-      "category": "Chemistry",
-      "difficulty": "Easy",
-      "packId": "flashcard_science_01",
-      "tags": [
-        "science",
-        "chemistry"
-      ]
-    },
-    {
-      "id": "fc_sci_007",
-      "gameType": "flashcard_challenge",
-      "prompt": "What does an atom’s atomic number represent?",
-      "explanation": "The number of protons in the nucleus of the atom.",
-      "category": "Chemistry",
-      "difficulty": "Medium",
-      "packId": "flashcard_science_01",
-      "tags": [
-        "science",
-        "chemistry"
-      ]
-    },
-    {
-      "id": "fc_sci_008",
-      "gameType": "flashcard_challenge",
-      "prompt": "What is the SI unit of force?",
-      "explanation": "The newton (N), equal to one kilogram metre per second squared.",
-      "category": "Physics",
-      "difficulty": "Easy",
-      "packId": "flashcard_science_01",
-      "tags": [
-        "science",
-        "physics"
-      ]
-    },
-    {
-      "id": "fc_sci_009",
-      "gameType": "flashcard_challenge",
-      "prompt": "What is the speed of light in a vacuum, approximately?",
-      "explanation": "About 3.0 × 10⁸ metres per second.",
-      "category": "Physics",
-      "difficulty": "Medium",
-      "packId": "flashcard_science_01",
-      "tags": [
-        "science",
-        "physics"
-      ]
-    },
-    {
-      "id": "fc_sci_010",
-      "gameType": "flashcard_challenge",
-      "prompt": "What does Newton’s third law state?",
-      "explanation": "For every action, there is an equal and opposite reaction.",
-      "category": "Physics",
-      "difficulty": "Medium",
-      "packId": "flashcard_science_01",
-      "tags": [
-        "science",
-        "physics"
-      ]
-    },
-    {
-      "id": "fc_sci_011",
-      "gameType": "flashcard_challenge",
-      "prompt": "Why does the Moon appear to shine?",
-      "explanation": "It reflects sunlight; it does not produce its own visible light.",
-      "category": "Earth & Space",
-      "difficulty": "Easy",
-      "packId": "flashcard_science_01",
-      "tags": [
-        "science",
-        "earth_space"
-      ]
-    },
-    {
-      "id": "fc_sci_012",
-      "gameType": "flashcard_challenge",
-      "prompt": "What causes the seasons on Earth?",
-      "explanation": "Earth’s axial tilt as it orbits the Sun changes the angle and duration of sunlight.",
-      "category": "Earth & Space",
-      "difficulty": "Challenge",
-      "packId": "flashcard_science_01",
-      "tags": [
-        "science",
-        "earth_space"
-      ]
-    }
-  ]
-}
+[
+  {
+    "id": "fc_sci_001",
+    "gameType": "flashcard_challenge",
+    "prompt": "What is the basic unit of life?",
+    "explanation": "The cell is the basic structural and functional unit of life.",
+    "category": "Biology",
+    "difficulty": "Easy",
+    "packId": "flashcard_science_01",
+    "tags": [
+      "science",
+      "biology"
+    ]
+  },
+  {
+    "id": "fc_sci_002",
+    "gameType": "flashcard_challenge",
+    "prompt": "Which organelle is called the powerhouse of the cell?",
+    "explanation": "The mitochondrion produces most of the cell’s usable energy (ATP).",
+    "category": "Biology",
+    "difficulty": "Easy",
+    "packId": "flashcard_science_01",
+    "tags": [
+      "science",
+      "biology"
+    ]
+  },
+  {
+    "id": "fc_sci_003",
+    "gameType": "flashcard_challenge",
+    "prompt": "What molecule carries genetic instructions?",
+    "explanation": "DNA stores hereditary information used in growth, development, and reproduction.",
+    "category": "Biology",
+    "difficulty": "Easy",
+    "packId": "flashcard_science_01",
+    "tags": [
+      "science",
+      "biology"
+    ]
+  },
+  {
+    "id": "fc_sci_004",
+    "gameType": "flashcard_challenge",
+    "prompt": "What is photosynthesis?",
+    "explanation": "The process by which plants use light energy to make sugars from carbon dioxide and water.",
+    "category": "Biology",
+    "difficulty": "Medium",
+    "packId": "flashcard_science_01",
+    "tags": [
+      "science",
+      "biology"
+    ]
+  },
+  {
+    "id": "fc_sci_005",
+    "gameType": "flashcard_challenge",
+    "prompt": "What is the chemical symbol for sodium?",
+    "explanation": "Na. It comes from the Latin name natrium.",
+    "category": "Chemistry",
+    "difficulty": "Easy",
+    "packId": "flashcard_science_01",
+    "tags": [
+      "science",
+      "chemistry"
+    ]
+  },
+  {
+    "id": "fc_sci_006",
+    "gameType": "flashcard_challenge",
+    "prompt": "What is the pH of a neutral solution at 25°C?",
+    "explanation": "A pH of 7 is neutral at 25°C.",
+    "category": "Chemistry",
+    "difficulty": "Easy",
+    "packId": "flashcard_science_01",
+    "tags": [
+      "science",
+      "chemistry"
+    ]
+  },
+  {
+    "id": "fc_sci_007",
+    "gameType": "flashcard_challenge",
+    "prompt": "What does an atom’s atomic number represent?",
+    "explanation": "The number of protons in the nucleus of the atom.",
+    "category": "Chemistry",
+    "difficulty": "Medium",
+    "packId": "flashcard_science_01",
+    "tags": [
+      "science",
+      "chemistry"
+    ]
+  },
+  {
+    "id": "fc_sci_008",
+    "gameType": "flashcard_challenge",
+    "prompt": "What is the SI unit of force?",
+    "explanation": "The newton (N), equal to one kilogram metre per second squared.",
+    "category": "Physics",
+    "difficulty": "Easy",
+    "packId": "flashcard_science_01",
+    "tags": [
+      "science",
+      "physics"
+    ]
+  },
+  {
+    "id": "fc_sci_009",
+    "gameType": "flashcard_challenge",
+    "prompt": "What is the speed of light in a vacuum, approximately?",
+    "explanation": "About 3.0 × 10⁸ metres per second.",
+    "category": "Physics",
+    "difficulty": "Medium",
+    "packId": "flashcard_science_01",
+    "tags": [
+      "science",
+      "physics"
+    ]
+  },
+  {
+    "id": "fc_sci_010",
+    "gameType": "flashcard_challenge",
+    "prompt": "What does Newton’s third law state?",
+    "explanation": "For every action, there is an equal and opposite reaction.",
+    "category": "Physics",
+    "difficulty": "Medium",
+    "packId": "flashcard_science_01",
+    "tags": [
+      "science",
+      "physics"
+    ]
+  },
+  {
+    "id": "fc_sci_011",
+    "gameType": "flashcard_challenge",
+    "prompt": "Why does the Moon appear to shine?",
+    "explanation": "It reflects sunlight; it does not produce its own visible light.",
+    "category": "Earth & Space",
+    "difficulty": "Easy",
+    "packId": "flashcard_science_01",
+    "tags": [
+      "science",
+      "earth_space"
+    ]
+  },
+  {
+    "id": "fc_sci_012",
+    "gameType": "flashcard_challenge",
+    "prompt": "What causes the seasons on Earth?",
+    "explanation": "Earth’s axial tilt as it orbits the Sun changes the angle and duration of sunlight.",
+    "category": "Earth & Space",
+    "difficulty": "Challenge",
+    "packId": "flashcard_science_01",
+    "tags": [
+      "science",
+      "earth_space"
+    ]
+  }
+]
