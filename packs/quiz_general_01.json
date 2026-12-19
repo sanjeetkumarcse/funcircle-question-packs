@@ -1,113 +1,62 @@
-
 [
   {
-    "id": "quiz_gen_001",
+    "id": "quiz_sample_001",
     "gameType": "quiz_battle",
-    "packId": "quiz_general_01",
+    "prompt": "What is the capital of France?",
+    "optionA": "Paris",
+    "optionB": "Rome",
+    "category": "Geography",
+    "difficulty": "Easy",
+    "packId": "quiz_sample_01",
+    "explanation": "Paris is the capital city of France.",
+    "tags": ["correct_a"]
+  },
+  {
+    "id": "quiz_sample_002",
+    "gameType": "quiz_battle",
     "prompt": "Which planet is known as the Red Planet?",
-    "options": ["Venus", "Mars", "Jupiter", "Mercury"],
-    "correctAnswer": "Mars",
+    "optionA": "Venus",
+    "optionB": "Mars",
     "category": "Science",
     "difficulty": "Easy",
-    "explanation": "Mars appears reddish because its surface contains iron oxide."
+    "packId": "quiz_sample_01",
+    "explanation": "Mars appears red because of iron oxide dust.",
+    "tags": ["correct_b"]
   },
   {
-    "id": "quiz_gen_002",
+    "id": "quiz_sample_003",
     "gameType": "quiz_battle",
-    "packId": "quiz_general_01",
-    "prompt": "What is the chemical symbol for gold?",
-    "options": ["Ag", "Au", "Fe", "Cu"],
-    "correctAnswer": "Au",
-    "category": "Science",
-    "difficulty": "Easy",
-    "explanation": "Au comes from the Latin word Aurum, meaning gold."
-  },
-  {
-    "id": "quiz_gen_003",
-    "gameType": "quiz_battle",
-    "packId": "quiz_general_01",
-    "prompt": "What is the capital of Australia?",
-    "options": ["Sydney", "Melbourne", "Canberra", "Perth"],
-    "correctAnswer": "Canberra",
-    "category": "Geography",
-    "difficulty": "Easy",
-    "explanation": "Canberra is the capital city of Australia."
-  },
-  {
-    "id": "quiz_gen_004",
-    "gameType": "quiz_battle",
-    "packId": "quiz_general_01",
-    "prompt": "Who developed the theory of general relativity?",
-    "options": ["Isaac Newton", "Albert Einstein", "Galileo Galilei", "Niels Bohr"],
-    "correctAnswer": "Albert Einstein",
-    "category": "Science",
-    "difficulty": "Medium",
-    "explanation": "Albert Einstein published his general theory of relativity in 1915."
-  },
-  {
-    "id": "quiz_gen_005",
-    "gameType": "quiz_battle",
-    "packId": "quiz_general_01",
-    "prompt": "What is 15 multiplied by 12?",
-    "options": ["160", "170", "180", "190"],
-    "correctAnswer": "180",
-    "category": "Mathematics",
-    "difficulty": "Easy",
-    "explanation": "15 × 12 = 180."
-  },
-  {
-    "id": "quiz_gen_006",
-    "gameType": "quiz_battle",
-    "packId": "quiz_general_01",
-    "prompt": "Which is the largest ocean on Earth?",
-    "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
-    "correctAnswer": "Pacific Ocean",
-    "category": "Geography",
-    "difficulty": "Easy",
-    "explanation": "The Pacific Ocean is the largest and deepest ocean on Earth."
-  },
-  {
-    "id": "quiz_gen_007",
-    "gameType": "quiz_battle",
-    "packId": "quiz_general_01",
-    "prompt": "Which data structure follows the Last In, First Out principle?",
-    "options": ["Queue", "Stack", "Linked List", "Tree"],
-    "correctAnswer": "Stack",
-    "category": "Technology",
-    "difficulty": "Medium",
-    "explanation": "A stack removes the most recently inserted item first."
-  },
-  {
-    "id": "quiz_gen_008",
-    "gameType": "quiz_battle",
-    "packId": "quiz_general_01",
-    "prompt": "In which year did India gain independence?",
-    "options": ["1945", "1946", "1947", "1950"],
-    "correctAnswer": "1947",
-    "category": "History",
-    "difficulty": "Easy",
-    "explanation": "India became independent on 15 August 1947."
-  },
-  {
-    "id": "quiz_gen_009",
-    "gameType": "quiz_battle",
-    "packId": "quiz_general_01",
     "prompt": "What does CPU stand for?",
-    "options": ["Central Processing Unit", "Computer Power Unit", "Central Program Utility", "Core Processing Utility"],
-    "correctAnswer": "Central Processing Unit",
+    "optionA": "Central Processing Unit",
+    "optionB": "Computer Primary Unit",
     "category": "Technology",
-    "difficulty": "Easy",
-    "explanation": "CPU stands for Central Processing Unit, which executes instructions in a computer."
+    "difficulty": "Medium",
+    "packId": "quiz_sample_01",
+    "explanation": "CPU means Central Processing Unit.",
+    "tags": ["correct_a"]
   },
   {
-    "id": "quiz_gen_010",
+    "id": "quiz_sample_004",
     "gameType": "quiz_battle",
-    "packId": "quiz_general_01",
-    "prompt": "What is the square root of 144?",
-    "options": ["10", "11", "12", "14"],
-    "correctAnswer": "12",
-    "category": "Mathematics",
-    "difficulty": "Easy",
-    "explanation": "12 multiplied by 12 equals 144."
+    "prompt": "Who wrote Romeo and Juliet?",
+    "optionA": "William Shakespeare",
+    "optionB": "Jane Austen",
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "packId": "quiz_sample_01",
+    "explanation": "Romeo and Juliet is a play by Shakespeare.",
+    "tags": ["correct_a"]
+  },
+  {
+    "id": "quiz_sample_005",
+    "gameType": "quiz_battle",
+    "prompt": "Which data structure follows FIFO order?",
+    "optionA": "Stack",
+    "optionB": "Queue",
+    "category": "Technology",
+    "difficulty": "Challenge",
+    "packId": "quiz_sample_01",
+    "explanation": "Queue uses First-In-First-Out ordering.",
+    "tags": ["correct_b"]
   }
 ]
