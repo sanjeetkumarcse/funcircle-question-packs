@@ -1,0 +1,482 @@
+[
+  {
+    "id": "td_couples_hi_truth_001",
+    "gameType": "truth_or_dare",
+    "prompt": "पहली बार मुझसे मिलकर तुम्हारे मन में क्या ख्याल आया था?",
+    "category": "Relationship",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_002",
+    "gameType": "truth_or_dare",
+    "prompt": "मेरी कौन-सी छोटी-सी आदत तुम्हें सबसे ज़्यादा मुस्कुराने पर मजबूर करती है?",
+    "category": "Romance",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_003",
+    "gameType": "truth_or_dare",
+    "prompt": "हमारी कौन-सी याद तुम दोबारा जीना चाहोगे/चाहोगी?",
+    "category": "Memories",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_004",
+    "gameType": "truth_or_dare",
+    "prompt": "तुम हमारे साथ कौन-सी नई गतिविधि आज़माना चाहोगे/चाहोगी?",
+    "category": "Adventure",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_005",
+    "gameType": "truth_or_dare",
+    "prompt": "कौन-सा गाना तुम्हें हमारी कहानी की याद दिलाता है?",
+    "category": "Romance",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_006",
+    "gameType": "truth_or_dare",
+    "prompt": "किस समय तुम्हें लगता है कि मैं तुम्हारी सबसे ज़्यादा कद्र करता/करती हूँ?",
+    "category": "Relationship",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_007",
+    "gameType": "truth_or_dare",
+    "prompt": "हाल ही में तुमने मेरे बारे में कौन-सी नई बात जानी?",
+    "category": "Relationship",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_008",
+    "gameType": "truth_or_dare",
+    "prompt": "ऐसा कौन-सा लक्ष्य है जिसे तुम चाहते/चाहती हो कि हम मिलकर पूरा करें?",
+    "category": "Future",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_009",
+    "gameType": "truth_or_dare",
+    "prompt": "मेरे साथ एक सुकून भरा दिन बिताने का तुम्हारा पसंदीदा तरीका क्या है?",
+    "category": "Lifestyle",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_010",
+    "gameType": "truth_or_dare",
+    "prompt": "हम दोनों कौन-सी नई परंपरा शुरू कर सकते हैं?",
+    "category": "Future",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_011",
+    "gameType": "truth_or_dare",
+    "prompt": "ऐसी कौन-सी बात थी जिसे बताने में तुम्हें शुरुआत में झिझक हुई थी?",
+    "category": "Relationship",
+    "difficulty": "Challenge",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_012",
+    "gameType": "truth_or_dare",
+    "prompt": "मेरी कौन-सी खूबी तुम्हें सबसे ज़्यादा पसंद है और क्यों?",
+    "category": "Appreciation",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_013",
+    "gameType": "truth_or_dare",
+    "prompt": "किस जगह पर तुम मेरे साथ घूमने जाने का सपना देखते/देखती हो?",
+    "category": "Travel",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_014",
+    "gameType": "truth_or_dare",
+    "prompt": "हम आपस में बेहतर बातचीत करने के लिए क्या बदल सकते हैं?",
+    "category": "Relationship",
+    "difficulty": "Challenge",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_015",
+    "gameType": "truth_or_dare",
+    "prompt": "हमारा कौन-सा पल तुम्हें मेरे सबसे करीब महसूस कराता है?",
+    "category": "Memories",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_016",
+    "gameType": "truth_or_dare",
+    "prompt": "कौन-सा नया शौक तुम मेरे साथ सीखना चाहोगे/चाहोगी?",
+    "category": "Lifestyle",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_017",
+    "gameType": "truth_or_dare",
+    "prompt": "मेरी कौन-सी मज़ेदार आदत तुम्हें मन ही मन अच्छी लगती है?",
+    "category": "Funny",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_018",
+    "gameType": "truth_or_dare",
+    "prompt": "मेरे साथ तुम्हारी सपनों की डेट कैसी होगी?",
+    "category": "Romance",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_019",
+    "gameType": "truth_or_dare",
+    "prompt": "तुम्हारे हिसाब से रिश्ते को मज़बूत बनाने वाला सबसे ज़रूरी वादा कौन-सा है?",
+    "category": "Relationship",
+    "difficulty": "Challenge",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_truth_020",
+    "gameType": "truth_or_dare",
+    "prompt": "आने वाले समय में ऐसी कौन-सी खुशी है जिसे तुम मेरे साथ मनाना चाहते/चाहती हो?",
+    "category": "Future",
+    "difficulty": "Challenge",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "truth"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_001",
+    "gameType": "truth_or_dare",
+    "prompt": "मेरी तारीफ़ करो, लेकिन 'खूबसूरत' या 'प्यारा' शब्दों का इस्तेमाल मत करना।",
+    "category": "Appreciation",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_002",
+    "gameType": "truth_or_dare",
+    "prompt": "जिस तरह हम पहली बार मिले या मिले थे, उस पल की नकल करके दिखाओ।",
+    "category": "Funny",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_003",
+    "gameType": "truth_or_dare",
+    "prompt": "मेरा हाथ पकड़कर एक ऐसी बात बताओ जिसकी तुम मुझमें कद्र करते/करती हो।",
+    "category": "Romance",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_004",
+    "gameType": "truth_or_dare",
+    "prompt": "हम दोनों मिलकर 20 सेकंड का मज़ेदार डांस करो।",
+    "category": "Funny",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_005",
+    "gameType": "truth_or_dare",
+    "prompt": "अपना पसंदीदा गाना चुनकर उसकी एक पंक्ति मुझे गाकर सुनाओ।",
+    "category": "Romance",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_006",
+    "gameType": "truth_or_dare",
+    "prompt": "घर में मौजूद चीज़ों से हमारे लिए एक छोटी-सी सरप्राइज़ डेट की योजना बनाओ।",
+    "category": "Romance",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_007",
+    "gameType": "truth_or_dare",
+    "prompt": "एक मिनट में मेरा मज़ेदार चित्र बनाओ।",
+    "category": "Funny",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_008",
+    "gameType": "truth_or_dare",
+    "prompt": "मुझे किसी फ़िल्म के नाम से बताओ और समझाओ कि वह नाम मुझ पर क्यों फिट बैठता है।",
+    "category": "Funny",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_009",
+    "gameType": "truth_or_dare",
+    "prompt": "अगर मैं सहज महसूस करूँ, तो मेरे कंधों की 30 सेकंड तक हल्की मालिश करो।",
+    "category": "Care",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_010",
+    "gameType": "truth_or_dare",
+    "prompt": "मेरे बारे में दो पंक्तियों की एक छोटी कविता बनाओ।",
+    "category": "Romance",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_011",
+    "gameType": "truth_or_dare",
+    "prompt": "मेरे चुने हुए गाने पर मेरे साथ डांस करो।",
+    "category": "Romance",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_012",
+    "gameType": "truth_or_dare",
+    "prompt": "मेरी तीन खूबियाँ बताओ जिनके लिए तुम आभारी हो।",
+    "category": "Appreciation",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_013",
+    "gameType": "truth_or_dare",
+    "prompt": "अगले दो मिनट तक किसी फ़िल्म के ट्रेलर जैसी नाटकीय आवाज़ में बात करो।",
+    "category": "Funny",
+    "difficulty": "Challenge",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_014",
+    "gameType": "truth_or_dare",
+    "prompt": "60 सेकंड में हमारे सपनों के वीकेंड की योजना बनाओ।",
+    "category": "Future",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_015",
+    "gameType": "truth_or_dare",
+    "prompt": "हम दोनों किसी यादगार तस्वीर वाला पोज़ दोहराओ।",
+    "category": "Memories",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_016",
+    "gameType": "truth_or_dare",
+    "prompt": "हम दोनों मिलकर एक गुप्त हैंडशेक बनाओ।",
+    "category": "Funny",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_017",
+    "gameType": "truth_or_dare",
+    "prompt": "हमारी भविष्य की किसी यात्रा पर एक मिनट की कहानी सुनाओ।",
+    "category": "Future",
+    "difficulty": "Challenge",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_018",
+    "gameType": "truth_or_dare",
+    "prompt": "अगर सामान उपलब्ध हो, तो मेरे लिए एक छोटा-सा स्नैक तैयार करो या सजाकर दो।",
+    "category": "Care",
+    "difficulty": "Medium",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_019",
+    "gameType": "truth_or_dare",
+    "prompt": "बारी-बारी से ऐसी पाँच चीज़ें बताओ जो हम दोनों को पसंद हैं।",
+    "category": "Connection",
+    "difficulty": "Challenge",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  },
+  {
+    "id": "td_couples_hi_dare_020",
+    "gameType": "truth_or_dare",
+    "prompt": "अगर हम दोनों सहज हों, तो 20 सेकंड का प्यार भरा आलिंगन साझा करो।",
+    "category": "Romance",
+    "difficulty": "Easy",
+    "packId": "truth_dare_couples_hi_01",
+    "explanation": null,
+    "tags": [
+      "dare"
+    ]
+  }
+]
