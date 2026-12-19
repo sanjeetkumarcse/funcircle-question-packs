@@ -61,6 +61,21 @@
   "language": "en",
   "version": 1,
   "accessCode": "QUIZSMP1"
+},
+{
+  "packId": "truth_dare_couples_hi_01",
+  "name": "कपल्स ट्रुथ या डेयर – हिंदी",
+  "description": "जोड़ों के लिए रोमांटिक, मज़ेदार और रिश्ते को बेहतर समझने वाले हिंदी ट्रुथ और डेयर प्रश्न।",
+  "questionCount": 40,
+  "games": [
+    "truth_or_dare"
+  ],
+  "file": "packs/truth_dare_couples_hi_01.json",
+  "downloadUrl": "https://raw.githubusercontent.com/sanjeetkumarcse/funcircle-question-packs/main/packs/truth_dare_couples_hi_01.json",
+  "isFree": true,
+  "language": "hi",
+  "version": 1,
+  "accessCode": "COUPLESHI1"
 }
   ]
 }
