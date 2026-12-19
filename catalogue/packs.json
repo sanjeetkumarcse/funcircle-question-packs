@@ -47,6 +47,20 @@
       "language": "en",
       "version": 1,
       "accessCode": "COUPLES1"
-    }
+    },
+
+    {
+  "packId": "quiz_general_01",
+  "name": "General Knowledge Quiz - Pack 1",
+  "description": "A beginner-friendly quiz covering science, geography, technology, history and mathematics.",
+  "questionCount": 10,
+  "games": ["quiz_battle"],
+  "file": "packs/quiz_general_01.json",
+  "downloadUrl": "https://raw.githubusercontent.com/sanjeetkumarcse/funcircle-question-packs/main/packs/quiz_general_01.json",
+  "isFree": true,
+  "language": "en",
+  "version": 1,
+  "accessCode": "GENQUIZ1"
+}
   ]
 }
