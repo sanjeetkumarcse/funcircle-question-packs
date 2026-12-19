@@ -50,17 +50,17 @@
     },
 
     {
-  "packId": "quiz_general_01",
-  "name": "General Knowledge Quiz - Pack 1",
-  "description": "A beginner-friendly quiz covering science, geography, technology, history and mathematics.",
-  "questionCount": 10,
+  "packId": "quiz_sample_01",
+  "name": "Sample Quiz Pack",
+  "description": "Starter sample pack for Quiz Battle code-download testing.",
+  "questionCount": 5,
   "games": ["quiz_battle"],
-  "file": "packs/quiz_general_01.json",
-  "downloadUrl": "https://raw.githubusercontent.com/sanjeetkumarcse/funcircle-question-packs/main/packs/quiz_general_01.json",
+  "file": "packs/quiz_sample_01.json",
+  "downloadUrl": "https://raw.githubusercontent.com/<your-user-or-org>/<your-repo>/<branch>/packs/quiz_sample_01.json",
   "isFree": true,
   "language": "en",
   "version": 1,
-  "accessCode": "GENQUIZ1"
+  "accessCode": "QUIZSMP1"
 }
   ]
 }
